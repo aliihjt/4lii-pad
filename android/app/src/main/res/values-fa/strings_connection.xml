@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Connection settings (page overview › Wi-Fi). -->
+<resources>
+    <string name="conn_title">اتصال Wi-Fi</string>
+    <string name="conn_message">کامپیوتر: %1$s\nآدرس‌های زمان جفت‌سازی: %2$s\nآخرین بار روی این شبکه پیدا شد در: %3$s\nاتصال از طریق: %4$s\n\nروی یک شبکه Wi-Fi دیگر، کامپیوتر معمولاً آدرس دیگری دارد. آن را پایین بنویس (چندتا را با ویرگول جدا کن)، یا در همین Wi-Fi دنبالش بگرد. اگر خانه را خالی بگذاری، فقط آدرس‌های جفت‌شده و پیداشده استفاده می‌شوند.</string>
+    <string name="conn_hint">مثلاً 192.168.1.20</string>
+    <string name="conn_none">هیچ</string>
+    <string name="conn_route_none">وصل نیست</string>
+    <string name="conn_save">ذخیره</string>
+    <string name="conn_search">جستجو در این Wi-Fi</string>
+    <string name="conn_saved">ذخیره شد. در حال اتصال…</string>
+    <string name="conn_invalid">ذخیره نشد: آدرس IP یا نام میزبان بنویس.</string>
+    <string name="conn_searching">در حال جستجوی کامپیوتر در این Wi-Fi…</string>
+    <string name="conn_found">کامپیوتر در %1$s پیدا شد</string>
+    <string name="conn_not_found">کامپیوتر در این Wi-Fi پیدا نشد. PhoneBox روی آن باز است و Wi-Fi در تنظیماتش روشن است؟</string>
+    <string name="conn_not_paired">این گوشی هنوز با هیچ کامپیوتری جفت نشده. یک بار به کامپیوتر وصلش کن، یا کد QR جفت‌سازی را اسکن کن (تنظیمات PhoneBox › Wi-Fi &amp; Tailscale).</string>
+    <string name="conn_auto">وقتی کامپیوتر جواب نمی‌دهد، خودکار جستجو کن</string>
+    <string name="conn_auto_hint">همه آدرس‌های این Wi-Fi را امتحان می‌کند (فقط گواهی کامپیوتر بررسی می‌شود و هیچ توکنی فرستاده نمی‌شود)، که شبکه‌های اداره یا مدرسه ممکن است آن را اسکن حساب کنند. فقط وقتی پنل روی صفحه است: حداکثر هر ۴۵ ثانیه، و بعد از ناکامی‌ها تا ۱۰ دقیقه فاصله.</string>
+</resources>
