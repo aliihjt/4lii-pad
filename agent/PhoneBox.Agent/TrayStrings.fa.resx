@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>2.0</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+    </resheader>
+    <data xml:space="preserve" name="settings">
+        <value>تنظیمات…</value>
+    </data>
+    <data xml:space="preserve" name="openPanel">
+        <value>باز کردن پنل روی گوشی</value>
+    </data>
+    <data xml:space="preserve" name="editConfig">
+        <value>ویرایش config.json</value>
+    </data>
+    <data xml:space="preserve" name="openLog">
+        <value>باز کردن گزارش</value>
+    </data>
+    <data xml:space="preserve" name="autostart">
+        <value>اجرا همراه با ویندوز</value>
+    </data>
+    <data xml:space="preserve" name="quit">
+        <value>خروج</value>
+    </data>
+    <data xml:space="preserve" name="connected">
+        <value>گوشی وصل است ({0})</value>
+    </data>
+    <data xml:space="preserve" name="disconnected">
+        <value>هیچ گوشی‌ای وصل نیست</value>
+    </data>
+    <data xml:space="preserve" name="tooltipConnected">
+        <value>PhoneBox — گوشی وصل است</value>
+    </data>
+    <data xml:space="preserve" name="tooltipWaiting">
+        <value>PhoneBox — منتظر گوشی</value>
+    </data>
+    <data xml:space="preserve" name="autostartError">
+        <value>میان‌بر شروع خودکار عوض نشد: {0}</value>
+    </data>
+    <data xml:space="preserve" name="portTaken">
+        <value>PhoneBox باز نمی‌شود: درگاه {0} دست {1} است. آن برنامه را ببند و PhoneBox را دوباره باز کن.</value>
+    </data>
+    <data xml:space="preserve" name="portTakenUnknown">
+        <value>PhoneBox باز نمی‌شود: درگاه {0} دست برنامه دیگری است. آن برنامه را ببند و PhoneBox را دوباره باز کن.</value>
+    </data>
+    <data xml:space="preserve" name="portReserved">
+        <value>PhoneBox باز نمی‌شود: درگاه {0} را ویندوز رزرو کرده. معمولاً راه‌اندازی دوباره کامپیوتر آزادش می‌کند. برای دیدن درگاه‌های رزروشده این را اجرا کن: netsh interface ipv4 show excludedportrange protocol=tcp</value>
+    </data>
+</root>

@@ -26,6 +26,7 @@
   <a href="docs/README.hi.md">हिन्दी</a> ·
   <a href="docs/README.cs.md">Čeština</a> ·
   <a href="docs/README.ar.md">العربية</a> ·
+  <a href="docs/README.fa.md">فارسی</a> ·
   <a href="docs/README.zh-Hant.md">中文（繁體）</a>
 </p>
 
@@ -53,7 +54,7 @@ Windows, Linux and macOS. No root, PhoneBox account or cloud service required.</
 <sub>Example layouts with demo data.</sub></p>
 
 PhoneBox pairs a full-screen **Android app** with a small **desktop agent**. Build your panel in a browser-based
-visual editor: **142 widgets**, **30 templates**, multiple pages and a live preview. Connect several phones with
+visual editor: **143 widgets**, **30 templates**, multiple pages and a live preview. Connect several phones with
 their own layouts, or switch one phone between paired computers.
 
 ## What you can do

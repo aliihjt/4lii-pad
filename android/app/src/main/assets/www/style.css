@@ -2076,3 +2076,13 @@ body.controls-top .ap-foot { order: -1; margin-bottom: 4px; }
 .pt-note { margin: auto; font-size: 12px; color: var(--muted); text-align: center; padding: 0 8px; }
 .pt-est { font-size: 10px; color: var(--muted); opacity: .85; text-align: center; }
 .pt-note[hidden], .pt-est[hidden], .pt-next[hidden], .pt-list[hidden] { display: none; }
+
+/* Fal-e Hafez (widgets/hafez.js): a random ghazal, couplet by couplet, always right to left */
+.w-hafez { padding: 9px 12px 8px; display: flex; flex-direction: column; gap: 6px; cursor: pointer; }
+.hz-poem { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: clamp(6px, 3cqh, 12px); text-align: right; }
+.hz-beit { display: flex; flex-direction: column; gap: 2px; }
+.hz-m { font-size: clamp(12px, 7cqh, 20px); line-height: 1.6; }
+.hz-m2 { padding-inline-start: 1.5em; color: var(--muted); }
+.hz-hint { font-size: clamp(10px, 5cqh, 13px); color: var(--dim); text-align: center; }
+.w-hafez.hz-empty .hz-poem { display: none; }
+.w-hafez.hz-empty .hz-hint { flex: 1; display: flex; align-items: center; justify-content: center; font-size: clamp(13px, 9cqh, 22px); color: var(--muted); }
