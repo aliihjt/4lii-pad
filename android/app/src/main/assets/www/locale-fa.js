@@ -801,7 +801,23 @@ window.PhoneBoxLocaleData = Object.assign(window.PhoneBoxLocaleData || {}, {
       "Year": "سال",
       "{m}m": "{m} د",
       "{h}h {m}m": "{h} س {m} د",
-      "{d}d": "{d} ر"
+      "{d}d": "{d} ر",
+      "Prayer times": "اوقات شرعی",
+      "Fajr": "صبح",
+      "Sunrise": "طلوع آفتاب",
+      "Dhuhr": "ظهر",
+      "Asr": "عصر",
+      "Maghrib": "مغرب",
+      "Isha": "عشا",
+      "Set a location in Weather or widget options": "در تنظیمات آب‌وهوا یا گزینه‌های ویجت یک مکان تعیین کن",
+      "Estimated (polar day/night)": "تخمینی (روز یا شب قطبی)",
+      "Invalid coordinates in Weather or widget options": "مختصات در تنظیمات آب‌وهوا یا گزینه‌های ویجت نامعتبر است"
+    },
+    "catalog": {
+      "The MQTT connection's state and the time of its last message, the values your subscriptions put into pushed values and, if you allow it, buttons, toggles and sliders for the actions set on the computer. The broker, the subscriptions and the actions are set in Settings › General › MQTT.": "وضعیت اتصال MQTT و زمان آخرین پیامش، مقدارهایی که اشتراک‌هایت به مقدارهای ارسالی می‌دهند و، اگر اجازه بدهی، دکمه‌ها، کلیدها و لغزنده‌ها برای کارهایی که روی کامپیوتر تعریف شده‌اند. بروکر، اشتراک‌ها و کارها در Settings › General › MQTT تنظیم می‌شوند.",
+      "Keys of the pushed values to show, separated by commas (the keys of your MQTT subscriptions)": "کلیدهای مقدارهای ارسالی برای نمایش، جداشده با ویرگول (کلیدهای اشتراک‌های MQTT تو)",
+      "Actions to show, by their IDs, separated by commas (Settings › General › MQTT › Actions)": "کارهایی که نمایش داده شوند، با شناسه‌شان و جداشده با ویرگول (Settings › General › MQTT › Actions)",
+      "Allow MQTT actions from the phone": "اجازه اجرای کارهای MQTT از روی گوشی"
     }
   }
 });
