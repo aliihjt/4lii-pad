@@ -1,6 +1,6 @@
-<p align="center"><img src="agent/PhoneBox.Agent/phonebox.ico" width="72" alt="PhoneBox icon"></p>
+<p align="center"><img src="agent/PhoneBox.Agent/phonebox.ico" width="72" alt="4lii Pad icon"></p>
 
-<h1 align="center">PhoneBox</h1>
+<h1 align="center">4lii Pad</h1>
 
 <p align="center">
   <b>English</b> ·
@@ -28,6 +28,8 @@
   <a href="docs/README.ar.md">العربية</a> ·
   <a href="docs/README.zh-Hant.md">中文（繁體）</a>
 </p>
+
+<p align="center"><sub>4lii Pad is based on <a href="https://github.com/ersinkoc/phonebox">PhoneBox</a> by Ersin KOÇ (MIT license). It is a separate project and not run by the PhoneBox team.</sub></p>
 
 <p align="center"><b>Turn an old Android phone into a desk panel for your computer.</b><br>
 PC stats, AI coding sessions, music and touch controls over USB or Wi-Fi.<br>
