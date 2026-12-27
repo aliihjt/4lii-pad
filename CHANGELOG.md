@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Persian for the settings on the computer and for the widget list (names, descriptions, options and templates),
+  right to left. Product names and menu paths such as Settings › General stay in English.
+
 ## 1.0.0 — 2026-12-28
 
 The first 4lii Pad release, based on [PhoneBox](https://github.com/ersinkoc/phonebox) 0.10.4 by Ersin KOÇ.
