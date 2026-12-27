@@ -34,18 +34,18 @@
 
 <p align="center"><b>Turn an old Android phone into a desk panel for your computer.</b><br>
 PC stats, AI coding sessions, music and touch controls over USB or Wi-Fi.<br>
-Windows, Linux and macOS. No root, PhoneBox account or cloud service required.</p>
+Windows and Linux. No root, PhoneBox account or cloud service required.</p>
 
 <p align="center">
-  <a href="https://ersinkoc.github.io/phonebox/"><b>Try the live demo</b></a> ·
-  <a href="https://github.com/ersinkoc/phonebox/releases/latest"><b>Download</b></a> ·
+  <a href="https://aliihjt.github.io/4lii-pad/"><b>Try the live demo</b></a> ·
+  <a href="https://github.com/aliihjt/4lii-pad/releases/latest"><b>Download</b></a> ·
   <a href="#quick-start"><b>Quick start</b></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ersinkoc/phonebox/actions/workflows/build.yml"><img src="https://github.com/ersinkoc/phonebox/actions/workflows/build.yml/badge.svg" alt="Build status"></a>
-  <a href="https://github.com/ersinkoc/phonebox/releases/latest"><img src="https://img.shields.io/github/v/release/ersinkoc/phonebox?label=release" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-.NET%2010-512bd4" alt="Windows, Linux, macOS; .NET 10">
+  <a href="https://github.com/aliihjt/4lii-pad/actions/workflows/build.yml"><img src="https://github.com/aliihjt/4lii-pad/actions/workflows/build.yml/badge.svg" alt="Build status"></a>
+  <a href="https://github.com/aliihjt/4lii-pad/releases/latest"><img src="https://img.shields.io/github/v/release/aliihjt/4lii-pad?label=release" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Linux-.NET%2010-512bd4" alt="Windows, Linux; .NET 10">
   <img src="https://img.shields.io/badge/Android-5%2B-3ddc84" alt="Android 5+">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
 </p>
@@ -84,31 +84,33 @@ works without either. Release agents include .NET, so you do not need to install
 **Windows 10/11 x64 or Windows 11 ARM64** — paste into a normal PowerShell window:
 
 ```powershell
-irm https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.ps1 | iex
+irm https://raw.githubusercontent.com/aliihjt/4lii-pad/main/setup.ps1 | iex
 ```
 
-**Linux or macOS** — run as your own user:
+**Linux** — run as your own user:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash
+curl -fsSL https://raw.githubusercontent.com/aliihjt/4lii-pad/main/setup.sh | bash
 ```
 
 Setup downloads the latest release, checks its SHA-256 checksum, offers missing dependencies and start-at-login,
 and opens the settings at <http://127.0.0.1:8765>. It can also install the Android app over USB.
 Run setup again to update or repair the installation while keeping settings and pairings.
 
-> **Windows signing:** release agents are still unsigned: SignPath Foundation accepted PhoneBox and test signing works, and releases are signed once its release certificate is issued.
-> SmartScreen or antivirus software may warn or block them. See the [code signing policy](#code-signing-policy)
+> **Not code-signed:** SmartScreen or antivirus software may warn about the Windows program or block it. See [code signing](#code-signing)
 > and [installation warnings](docs/SETUP.md#quick-start). USB debugging should be authorized only on computers you trust.
 
-Read the scripts before running them: [Windows](setup.ps1) · [Linux/macOS](setup.sh).
+Read the scripts before running them: [Windows](setup.ps1) · [Linux](setup.sh).
 The [installation guide](docs/SETUP.md) covers options, dependencies, install paths, troubleshooting and uninstalling.
+
+**macOS:** there is no 4lii Pad build yet. **Already have PhoneBox?** 4lii Pad's computer program takes its place and
+keeps its settings; on the phone 4lii Pad is an app of its own, so install it and remove the PhoneBox app.
 
 ### 2. Connect the phone
 
 | USB | Wi-Fi only |
 |---|---|
-| Enable **Developer options → USB debugging**, connect a data cable and accept the phone's authorization prompt. Let setup install the app, or use **Settings → General → Install the phone app**. | Install the APK from the [latest release](https://github.com/ersinkoc/phonebox/releases/latest). Wi-Fi is off by default: open the settings page (tray icon, or `http://127.0.0.1:8765`), turn on **General → Wi-Fi & Tailscale → Let the phone connect without the USB cable**, click **Save**, then **Restart to apply** at the top. Choose **Pair a phone over Wi-Fi**, scan the pairing QR code and confirm the matching check code. |
+| Enable **Developer options → USB debugging**, connect a data cable and accept the phone's authorization prompt. Let setup install the app, or use **Settings → General → Install the phone app**. | Install the APK from the [latest release](https://github.com/aliihjt/4lii-pad/releases/latest). Wi-Fi is off by default: open the settings page (tray icon, or `http://127.0.0.1:8765`), turn on **General → Wi-Fi & Tailscale → Let the phone connect without the USB cable**, click **Save**, then **Restart to apply** at the top. Choose **Pair a phone over Wi-Fi**, scan the pairing QR code and confirm the matching check code. |
 | Wakes and opens the panel on connection; supports app updates over adb. | No adb or developer options needed; install app updates manually unless you later configure USB. |
 
 The phone app is not in any app store; it comes only from this repository's releases. It runs on Android 5.0 and
@@ -127,17 +129,9 @@ Swipe, tap the page dots or use the phone's volume keys to move between pages.
 <details>
 <summary><b>Other installation methods</b></summary>
 
-- **Manual download:** unzip the agent for your system from the [release page](https://github.com/ersinkoc/phonebox/releases/latest)
+- **Manual download:** unzip the agent for your system from the [release page](https://github.com/aliihjt/4lii-pad/releases/latest)
   and run it. Install the APK on the phone. Checksums and build provenance accompany the release assets.
-- **Scoop (Windows):**
-
-  ```powershell
-  scoop bucket add phonebox https://github.com/ersinkoc/phonebox
-  scoop install main/adb phonebox/phonebox
-  ```
-
 - **From source:** see the [installation guide](docs/SETUP.md#other-ways-to-install) and [development guide](docs/DEVELOPMENT.md).
-- **winget:** manifests are prepared in [packaging/winget](packaging/winget); see the installation guide for details.
 
 </details>
 
@@ -228,52 +222,17 @@ Open <http://127.0.0.1:8790/panel/> or <http://127.0.0.1:8790/settings/>.
 See [development commands](docs/DEVELOPMENT.md#development) for running the agent, building the APK and testing changes.
 Contributions are welcome; start with [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Code signing policy
+## Code signing
 
-Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by
-[SignPath Foundation](https://signpath.org/).
-
-- **Windows agent:** SignPath Foundation accepted the project and a test-signed build passed; releases stay unsigned
-  until the Foundation's release certificate is issued.
-  The intended signing target is `PhoneBoxAgent.exe` in the `win-x64` and `win-arm64` release zips, built by the
-  [release workflow](.github/workflows/release.yml). Every signing request requires manual approval.
-  Bundled runtime and library notices are in [THIRD-PARTY-NOTICES.txt](agent/PhoneBox.Agent/THIRD-PARTY-NOTICES.txt).
-- **Android app:** release APKs use the project's own signing key, independently of SignPath.
-- **Team roles:** committer, reviewer and signing approver: [ersinkoc](https://github.com/ersinkoc).
-  Pull requests from other contributors are reviewed before merging.
+- **Android app:** every release has the same 4lii Pad signing key, so a new version installs over the old one.
+- **Windows program:** not code-signed. Each release has SHA-256 checksums and GitHub's build provenance, which setup checks.
 - **Privacy:** see the [privacy policy](PRIVACY.md).
 
 ## Thanks
 
-People who tested PhoneBox on their own hardware:
+PhoneBox is the work of [Ersin KOÇ](https://github.com/ersinkoc) and its contributors. People who tested PhoneBox on their own hardware:
 
 - [anandyakshit](https://github.com/anandyakshit): Android 7 support, on an Android 7.1.1 phone ([#73](https://github.com/ersinkoc/phonebox/issues/73)).
-
-## Sponsor
-
-<!-- sponsor: WrongStack -->
-<p align="center">
-  <a href="https://wrongstack.com">
-    <img src="docs/sponsors/wrongstack.svg" width="900" alt="Sponsored by WrongStack — open-source AI coding with durable memory and multi-agent workflows. Explore wrongstack.com.">
-  </a>
-</p>
-<p align="center">
-  <strong>Supported by <a href="https://wrongstack.com">WrongStack</a></strong> ·
-  An open-source AI coding agent that remembers your codebase.<br>
-  <a href="https://wrongstack.com"><strong>Explore WrongStack →</strong></a> ·
-  <a href="https://github.com/wrongstack/wrongstack"><strong>View on GitHub &amp; give it a star ★</strong></a>
-</p>
-<!-- /sponsor: WrongStack -->
-
-## Star History
-
-<a href="https://www.star-history.com/#ersinkoc/phonebox&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ersinkoc/phonebox&type=Date&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ersinkoc/phonebox&type=Date">
-    <img alt="Star history of ersinkoc/phonebox" src="https://api.star-history.com/svg?repos=ersinkoc/phonebox&type=Date">
-  </picture>
-</a>
 
 ## License
 

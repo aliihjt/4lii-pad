@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # PhoneBox setup for Linux and macOS: installs the latest release, everything it needs, and the phone app.
 #
-#   curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash
-#   curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash -s -- --no-phone
+#   curl -fsSL https://raw.githubusercontent.com/aliihjt/4lii-pad/main/setup.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/aliihjt/4lii-pad/main/setup.sh | bash -s -- --no-phone
 #
 # Run it as yourself, not with sudo: it asks for sudo only to install packages, and asks first.
 # Running it again updates PhoneBox or repairs the installation; settings are kept.
@@ -18,8 +18,8 @@
 #   --dry-run           download and check everything, show what would happen, change nothing
 set -euo pipefail
 
-repo="ersinkoc/phonebox"
-package="net.oxog.phonebox.deskpanel"
+repo="aliihjt/4lii-pad"
+package="io.github.aliihjt.fourliipad"
 settings_url="http://127.0.0.1:8765"
 
 yes=0; phone=1; serial=""; autostart=1; start=1; extras=1; version=""; dry=0
@@ -474,7 +474,7 @@ install_phone_app() { # install_phone_app apk serial -> 0 when installed
     *) caution "The app could not be installed: $(printf '%s' "$out" | tr '\n' ' ')"; return 1 ;;
   esac
   ok 'PhoneBox app installed on the phone'
-  "$adb" -s "$device" shell am start -n "$package/.MainActivity" >/dev/null 2>&1 || true
+  "$adb" -s "$device" shell am start -n "$package/net.oxog.phonebox.deskpanel.MainActivity" >/dev/null 2>&1 || true
   return 0
 }
 
@@ -508,6 +508,8 @@ main() {
   esac
   if [ "$os" = osx ]; then
     # a shell under Rosetta reports x86_64 on Apple silicon; the native build is the right one
+    die "4lii Pad has no macOS build yet. PhoneBox, which it is based on, has one: https://github.com/ersinkoc/phonebox"
+    # shellcheck disable=SC2317 # for when there is one
     if [ "$(sysctl -n hw.optional.arm64 2>/dev/null || echo 0)" = 1 ]; then arch=arm64; else arch=x64; fi
   else
     case "$(uname -m)" in

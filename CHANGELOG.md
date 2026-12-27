@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+## 1.0.0 — 2026-12-28
+
+The first 4lii Pad release, based on [PhoneBox](https://github.com/ersinkoc/phonebox) 0.10.4 by Ersin KOÇ.
+
+- Persian on the phone: right-to-left panel, Persian texts and Jalali dates. The settings on the computer are still in
+  English when Persian is chosen.
+- New widget: Fal-e Hafez, a random ghazal from 495, without internet.
+- An app of its own on the phone (`io.github.aliihjt.fourliipad`): it does not replace PhoneBox and is not replaced by it.
+- Updates, setup and pairing use 4lii Pad's own address. Settings kept from PhoneBox move over by themselves.
+- Windows and Linux (x64 and ARM64). There is no macOS build yet, and the Windows program is not code-signed.
+
+Changes PhoneBox made after 0.10.4 that are in it too:
+
 - Home Assistant dashboard: an open dashboard no longer loads again every few minutes, nor when the phone turns upright
   or back. With a `.local` address the agent asked Windows for any address of the name, which often answered with its
   IPv6 addresses alone; the IPv4 address to try then came and went, and each change built the panel's pages again. The
